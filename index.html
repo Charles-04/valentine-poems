@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Poetic Carousel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Happy Valentine's Day, Babe</h1>
+            <p>A collection of heartfelt poems, just for you.</p>
+            <div class="heart-animation">❤️</div>
+        </div>
+    </header>
+
+    <section class="carousel-section">
+        <h2>Poetic Moments</h2>
+        <div class="carousel-container">
+            <div class="carousel">
+                <!-- Add your poem images here. Replace src with your image paths. Host images in a folder like 'images/' on GitHub. -->
+                <div class="slide"><img src="img/poem1.png" alt="Poem 1"></div>
+                <div class="slide"><img src="img/poem2.png" alt="Poem 2"></div>
+                <div class="slide"><img src="img/poem3.png" alt="Poem 3"></div>
+                <div class="slide"><img src="img/poem4.png" alt="Poem 4"></div>
+
+                <!-- Add more slides as needed -->
+            </div>
+            <button class="prev" onclick="prevSlide()">❮</button>
+            <button class="next" onclick="nextSlide()">❯</button>
+        </div>
+    </section>
+
+    <section class="envelope-section">
+        <h2>From your man</h2>
+        <div class="envelope-container" id="envelope">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="body">
+                    <div class="letter">
+                        <div class="message">
+                            <p>Obi m, <span class="highlight">Uto m</span>,</p>
+                            <p>From the very first moment our eyes met in Enugu, my heart knew you were different. Your smile lights up my day, and your laugh? It’s music sweeter than any Coldplay album.</p>
+                            <p>You are strong, radiant, unapologetically you. Every conversation with you feels like poetry, every shared glance like a promise. I adore the way your eyes sparkle when you talk about your dreams, the way you light up when you taste good oha soup, and how you make ordinary days feel magical.</p>
+                            <p>On this Valentine’s Day and every day after, I want you to know: You are my calm in the storm, my joy in the chaos, my forever favorite person. Thank you for being the heartbeat behind my smiles.</p>
+                            <p>With all my love, admiration, and endless butterflies,<br>
+                            <span class="signature">Yours forever ❤️</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="click-hint">Click the envelope to open your message</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created by Charles ❤️.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
